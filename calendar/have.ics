@@ -8,113 +8,6 @@ X-WR-CALDESC:Personlig så- og høstkalender til køkkenhaven
 X-WR-TIMEZONE:Europe/Copenhagen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:2669f8dff7f1b7e0db0f9350@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🌿 Høst porrer – Bed 2
-DESCRIPTION:Handling: Høst\nAfgrøde: porrer\nPlacering: Bed 2\nNote: Begy
- nd med de største porrer. Resten kan blive stående og høstes gennem eft
- eråret.\nHvornår: Begynd\, når stænglerne er mindst finger-tykke\; hø
- st efter behov\, så længe jorden kan løsnes.
-LOCATION:Bed 2
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🌿 Høst porrer – Bed 2
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:108a178910e97d3dd821f39c@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🥕 Høst gulerødder – Bed 3
-DESCRIPTION:Handling: Høst\nAfgrøde: gulerødder\nPlacering: Bed 3\nNote:
-  Prøvehøst først. Tag de største\, når skuldrene har en passende stø
- rrelse\, og lad resten vokse videre.\nHvornår: Prøvehøst først og tag 
- de største\, når skuldrene har passende størrelse\; lad resten vokse vi
- dere.
-LOCATION:Bed 3
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🥕 Høst gulerødder – Bed 3
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:e00a1c3a7e300d056347adff@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🥬 Høst efterårsspinat – Bed 1
-DESCRIPTION:Handling: Høst\nAfgrøde: efterårsspinat\nPlacering: Bed 1\nN
- ote: Pluk yderblade løbende og høst resten før hård frost.\nHvornår: 
- Høst\, mens bladene er friske\; pluk yderblade løbende og tag hele plant
- en\, når den går i stok eller før hård frost.
-LOCATION:Bed 1
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🥬 Høst efterårsspinat – Bed 1
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:2cc57e845ab5a9f24e87d152@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🥬 Høst efterårsspinat – Langbed
-DESCRIPTION:Handling: Høst\nAfgrøde: efterårsspinat\nPlacering: Langbed\
- nNote: Pluk yderblade løbende og høst resten før hård frost.\nHvornår
- : Høst\, mens bladene er friske\; pluk yderblade løbende og tag hele pla
- nten\, når den går i stok eller før hård frost.
-LOCATION:Langbed
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🥬 Høst efterårsspinat – Langbed
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:58bd4b0d5159fdd67f8a8271@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🧹 Ryd tomater\, agurker og peber – Drivhus
-DESCRIPTION:Handling: Ryd\nAfgrøde: tomater\, agurker og peber\nPlacering:
-  Drivhus\nNote: Fjern planterne\, når produktionen er slut. Kassér sygt 
- plantemateriale og kompostér kun det sunde.\nHvornår: Ryd\, når produkt
- ionen er slut eller kulde/frost stopper væksten\; fjern sygt plantemateri
- ale separat.
-LOCATION:Drivhus
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🧹 Ryd tomater\, agurker og peber – Drivhus
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1e0715f9b9c041116f60cd8e@havekalender.local
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261101
@@ -4542,6 +4435,116 @@ SEQUENCE:0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🥬 Høst spinat – Bed 1/Bed 3/Langbed
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:22356dd3afab8dfe954554da@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🌾 Klip eller nedmulch honningurt – Ledigt bed
+DESCRIPTION:Handling: Klip eller nedmulch\nAfgrøde: honningurt\nPlacering:
+  Ledigt bed\nNote: Klip før frøene modner\, gerne når blomstringen er v
+ ed at være ovre. Lad materialet ligge som jorddække eller fjern det\, hv
+ is bedet snart skal bruges.\nHvornår: Klip før frøene modner\, typisk n
+ år blomstringen er ved at være ovre.
+LOCATION:Ledigt bed
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🌾 Klip eller nedmulch honningurt – Ledigt bed
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:d798bd63870a2151a31c19b7@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🍂 Klargør kompost og jorddække – Udendørs bede
+DESCRIPTION:Handling: Klargør\nAfgrøde: kompost og jorddække\nPlacering:
+  Udendørs bede\nNote: Fjern syge planter\, lad sunde rødder blive hvor m
+ uligt\, fyld eventuelt kompost på\, og dæk bar jord med blade\, kompost 
+ eller andet jorddække. Brug dette især dér\, hvor det er blevet for sen
+ t til honningurt.\nHvornår: Gør det\, når området er ryddet nok til at
+  arbejde i\; tilpas kompost og dække efter den faktiske jordtilstand.
+LOCATION:Udendørs bede
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🍂 Klargør kompost og jorddække – Udendørs bede
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:7414c44382108b2b2cd71bd0@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🥬 Høst porrer – Bed 4
+DESCRIPTION:Handling: Høst\nAfgrøde: porrer\nPlacering: Bed 4\nNote: Begy
+ nd når stænglerne er mindst finger-tykke\, normalt fra efteråret. Løsn
+  dem med en greb og høst efter behov\; vinterfaste sorter kan blive ståe
+ nde\, hvis jorden ikke er frossen.\nHvornår: Begynd\, når stænglerne er
+  mindst finger-tykke\; høst efter behov\, så længe jorden kan løsnes.
+LOCATION:Bed 4
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🥬 Høst porrer – Bed 4
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4693553da550be1eac16d81c@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🥬 Høst rosenkål – Bed 2
+DESCRIPTION:Handling: Høst\nAfgrøde: rosenkål\nPlacering: Bed 2\nNote: H
+ øst de nederste faste knopper først og arbejd op ad stokken. Lad planter
+ ne stå gennem efterår og tidlig vinter\, så længe kvaliteten er god.\n
+ Hvornår: Høst efter størrelse og udseende frem for datoen\; tag afgrød
+ en\, mens den er frisk og før vejret forringer den.
+LOCATION:Bed 2
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🥬 Høst rosenkål – Bed 2
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:904a59c0cdf7124681568db0@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271029
+DTEND;VALUE=DATE:20271030
+SUMMARY:🧄 Sæt hvidløg – Bed 3
+DESCRIPTION:Handling: Sæt\nAfgrøde: hvidløg\nPlacering: Bed 3\nNote: Sæ
+ t fed med spidsen opad\; oktober er førstevalg.\nHvornår: Plant først\,
+  når det foregående hold er ryddet\, og jorden er løs og veldrænet\; u
+ ndgå vandmættet jord.
+LOCATION:Bed 3
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧄 Sæt hvidløg – Bed 3
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT
