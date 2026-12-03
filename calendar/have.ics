@@ -8,49 +8,6 @@ X-WR-CALDESC:Personlig så- og høstkalender til køkkenhaven
 X-WR-TIMEZONE:Europe/Copenhagen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1e0715f9b9c041116f60cd8e@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🍂 Lad ligge nedmulchet honningurt – Lille bed
-DESCRIPTION:Handling: Lad ligge\nAfgrøde: nedmulchet honningurt\nPlacering
- : Lille bed\nNote: Lad det nedklippede materiale beskytte jorden gennem vi
- nteren. Tilføj lidt blade\, hvis jorden stadig er synlig.\nHvornår: Tilp
- as efter hvad der faktisk står i bedet\, og dæk kun bar eller udsat jord
- \; undgå at kvæle levende afgrøder.
-LOCATION:Lille bed
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🍂 Lad ligge nedmulchet honningurt – Lille bed
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cbfee9780fb249c5d31169d2@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261101
-DTEND;VALUE=DATE:20261102
-SUMMARY:🧄 Sæt hvidløg efter gulerødder – Bed 3
-DESCRIPTION:Handling: Sæt\nAfgrøde: hvidløg efter gulerødder\nPlacering
- : Bed 3\nNote: Sæt hvidløg\, når gulerødderne er ryddet. Sæt feddene 
- med spidsen opad.\nHvornår: Plant først\, når det foregående hold er r
- yddet\, og jorden er løs og veldrænet\; undgå vandmættet jord.
-LOCATION:Bed 3
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🧄 Sæt hvidløg efter gulerødder – Bed 3
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:282625c2afb5b776ea1e18be@havekalender.local
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261105
