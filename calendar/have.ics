@@ -8,28 +8,6 @@ X-WR-CALDESC:Personlig så- og høstkalender til køkkenhaven
 X-WR-TIMEZONE:Europe/Copenhagen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:282625c2afb5b776ea1e18be@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261105
-DTEND;VALUE=DATE:20261106
-SUMMARY:🍂 Klargør drivhus og kapillærkasser – Drivhus
-DESCRIPTION:Handling: Klargør\nAfgrøde: drivhus og kapillærkasser\nPlace
- ring: Drivhus\nNote: Tøm og rengør kapillærkasser\, vask løse overflad
- er og tilfør kompost til eventuel jord i drivhuset.\nHvornår: Gør det\,
-  når området er ryddet nok til at arbejde i\; tilpas kompost og dække e
- fter den faktiske jordtilstand.
-LOCATION:Drivhus
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🍂 Klargør drivhus og kapillærkasser – Drivhus
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:a74438b84171963c1126a595@havekalender.local
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261112
