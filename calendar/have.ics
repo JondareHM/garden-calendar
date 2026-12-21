@@ -8,50 +8,6 @@ X-WR-CALDESC:Personlig så- og høstkalender til køkkenhaven
 X-WR-TIMEZONE:Europe/Copenhagen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:b1ee43f80492cafad365eafa@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🍂 Dæk bar jord efter spinat og rødbeder – Bed 1
-DESCRIPTION:Handling: Dæk\nAfgrøde: bar jord efter spinat og rødbeder\nP
- lacering: Bed 1\nNote: Lad eventuel honningurt ligge. Dæk øvrig bar jord
-  med et tyndt lag kompost og blade eller halm.\nHvornår: Tilpas efter hva
- d der faktisk står i bedet\, og dæk kun bar eller udsat jord\; undgå at
-  kvæle levende afgrøder.
-LOCATION:Bed 1
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🍂 Dæk bar jord efter spinat og rødbeder – Bed 1
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:cb48b627be720be92aca25b5@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261120
-DTEND;VALUE=DATE:20261121
-SUMMARY:🍂 Dæk ledige sektioner – Langbed
-DESCRIPTION:Handling: Dæk\nAfgrøde: ledige sektioner\nPlacering: Langbed\
- nNote: Lad ærterødder og eventuel honningurt blive. Dæk øvrige ledige 
- sektioner med kompost og blade eller halm.\nHvornår: Tilpas efter hvad de
- r faktisk står i bedet\, og dæk kun bar eller udsat jord\; undgå at kv
- æle levende afgrøder.
-LOCATION:Langbed
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🍂 Dæk ledige sektioner – Langbed
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:465337cabc3726e89cc3b62c@havekalender.local
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261125
