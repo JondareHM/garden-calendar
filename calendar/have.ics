@@ -8,29 +8,6 @@ X-WR-CALDESC:Personlig så- og høstkalender til køkkenhaven
 X-WR-TIMEZONE:Europe/Copenhagen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:465337cabc3726e89cc3b62c@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261125
-DTEND;VALUE=DATE:20261126
-SUMMARY:🍂 Klargør kompost og jorddække – Udendørs bede
-DESCRIPTION:Handling: Klargør\nAfgrøde: kompost og jorddække\nPlacering:
-  Udendørs bede\nNote: Kontrollér alle bede: fjern syge planter\, lad sun
- de rødder blive\, fordel et tyndt lag moden kompost og dæk resterende ba
- r jord med blade eller halm.\nHvornår: Gør det\, når området er ryddet
-  nok til at arbejde i\; tilpas kompost og dække efter den faktiske jordti
- lstand.
-LOCATION:Udendørs bede
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🍂 Klargør kompost og jorddække – Udendørs bede
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:1ea1b67fd04c156c9e700c08@havekalender.local
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261126
