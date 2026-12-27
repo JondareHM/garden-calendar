@@ -8,27 +8,6 @@ X-WR-CALDESC:Personlig så- og høstkalender til køkkenhaven
 X-WR-TIMEZONE:Europe/Copenhagen
 X-PUBLISHED-TTL:PT12H
 BEGIN:VEVENT
-UID:1ea1b67fd04c156c9e700c08@havekalender.local
-DTSTAMP:20260101T000000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:🌿 Høst porrer – Bed 2
-DESCRIPTION:Handling: Høst\nAfgrøde: porrer\nPlacering: Bed 2\nNote: Begy
- nd med de største porrer. Resten kan blive stående og høstes gennem eft
- eråret.\nHvornår: Begynd\, når stænglerne er mindst finger-tykke\; hø
- st efter behov\, så længe jorden kan løsnes.
-LOCATION:Bed 2
-CATEGORIES:Have
-STATUS:CONFIRMED
-TRANSP:TRANSPARENT
-SEQUENCE:0
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:🌿 Høst porrer – Bed 2
-TRIGGER:-P2D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:bb8f0ee5f7c14c45d35aed06@havekalender.local
 DTSTAMP:20260101T000000Z
 DTSTART;VALUE=DATE:20261201
@@ -4395,6 +4374,50 @@ SEQUENCE:0
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:🧄 Sæt hvidløg – Bed 3
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:ea420b77fc4ec93344de3c91@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:🥬 Høst porrer – Bed 4
+DESCRIPTION:Handling: Høst\nAfgrøde: porrer\nPlacering: Bed 4\nNote: Begy
+ nd når stænglerne er mindst finger-tykke\, normalt fra efteråret. Løsn
+  dem med en greb og høst efter behov\; vinterfaste sorter kan blive ståe
+ nde\, hvis jorden ikke er frossen.\nHvornår: Begynd\, når stænglerne er
+  mindst finger-tykke\; høst efter behov\, så længe jorden kan løsnes.
+LOCATION:Bed 4
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🥬 Høst porrer – Bed 4
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:4eafc64100d2b9948233e7d6@havekalender.local
+DTSTAMP:20260101T000000Z
+DTSTART;VALUE=DATE:20271126
+DTEND;VALUE=DATE:20271127
+SUMMARY:🥬 Høst rosenkål – Bed 2
+DESCRIPTION:Handling: Høst\nAfgrøde: rosenkål\nPlacering: Bed 2\nNote: H
+ øst de nederste faste knopper først og arbejd op ad stokken. Lad planter
+ ne stå gennem efterår og tidlig vinter\, så længe kvaliteten er god.\n
+ Hvornår: Høst efter størrelse og udseende frem for datoen\; tag afgrød
+ en\, mens den er frisk og før vejret forringer den.
+LOCATION:Bed 2
+CATEGORIES:Have
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+SEQUENCE:0
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🥬 Høst rosenkål – Bed 2
 TRIGGER:-P2D
 END:VALARM
 END:VEVENT
